@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+ul,
+ol {
+  list-style-type: none;
+  padding-left: 0;
+  margin-block: 0;
+}
+
+a {
+  text-decoration-line: none;
+}
+
+.container {
+  width: 1240px;
+  padding-inline: 20px;
+  margin-inline: auto;
+}
+
+.header-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.header-item {
+  display: flex;
+  gap: 60px;
+}
+
+.a-1 {
+  color: #C9D6DF;
+}
+
+.header-1 {
+  background-image: url("img-1.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 647px;
+}
+
+.h3 {
+  font-size: 34px;
+  font-weight: 400;
+  color: #C9D6DF;
+  padding: 19px 88px;
+}
+
+.h2 {
+  font-size: 40px;
+  font-weight: 400;
+  color: #C9D6DF;
+  padding: 19px 88px;
+  margin-bottom: 8px;
+}
+
+.div-1 {
+  background-image: url("./img-2.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 500px;
+}
+
+.img-3 {
+  background-image: url("./img-3.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 341px;
+}
+
+.img-4 {
+  background-image: url("./img-4.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 341px;
+  width: 590px;
+}
+
+.header-2-list {
+  display: flex;
+  gap: 112px;
+  margin-top: 50px;
+}
+
+.h3-h {
+  font-size: 34px;
+  font-weight: 400;
+  color: #C9D6DF;
+}
+
+.h2-h {
+  font-size: 40px;
+  font-weight: 400;
+  color: #C9D6DF;
+  padding: 8px 106px;
+}
+
+.div-2 {
+  background-color: #52616B;
+  margin-top: 50px;
+}
+
+section {
+  background-image: url("./img-5.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 648px;
+}
+
+.h4 {
+  font-size: 45px;
+  font-weight: 400;
+  color: #F0F5F9;
+  text-align: center;
+}
+
+.a-2 {
+  color: #C9D6DF;
+  padding: 18px 73px;
+  background-color: #1E2022;
+  border-radius: 8px;
+  margin: 21px 600px;
+}
+
+.footer-1-list {
+  display: flex;
+  gap: 23px;
+}
+
+.h5 {
+  font-size: 34px;
+  font-weight: 600;
+  color: #C9D6DF;
+}
+
+.footer-1 {
+  background-image: url("./img-6.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 629px;
+}
+
+.img {
+  margin-top: 50px;
+}
+
+.footer-2-list{
+  display: flex;
+  gap: 100px;
+} 
+
+.h6 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #F0F5F9;
+}
+
+.h7 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #C9D6DF;
+}
+
+.footer-2 {
+  background-color: #1E2022;
+}
